@@ -1,0 +1,156 @@
+1.Explain constructor chaining using this() with example 
+    constructor is a special type of method used to create the copy of the class, it does not have the return type ,new keyword by using the help of the constructor it will create the copy of the class.
+this() keyword is mainly used to point that the object is belong to this class directly .it will point that object directly within the class.
+
+
+2.Explain the default values assienged to instance variable in Java with example
+
+    In java if we create the object but not at all initialized the values the Java itself it will assign the default values to the object by itself for example : string it assign null, Integer 0, For double 0.0 like that it will assign there default values to it.
+
+
+4.write a program to demonstrate the default constructor
+
+     There are mainly two types of constructor one is default and one more is parameterized constructor
+     class Hospital{
+        int year;
+        String name;
+        Doctor doctor
+        public void getHospitalDetails(){
+          
+        doctor.getDoctorDetails();
+}
+
+Hospital(){
+//Default constructor
+}
+}
+class Doctor{
+int exp;
+public void getDoctorDEtails(){
+
+System.out.println("the doctor name is "+ name);
+System.out.println("the doctor exp is "+ exp);
+
+}
+}
+class HospitalExecutor{
+public static void main(String[] a){
+ Doctor d= new Doctor();
+ d.name="pranav";
+ d.exp=15;
+
+}
+}
+Java itself will create the constructor called Hospital() it was same name as the class name.
+
+
+5.Write a program using the parameterized Constructor
+    class Student{
+       String name;
+       int age;
+       int rollno;
+     Student(String name,int age, int rollno){
+      this.name="Adi";
+      this.age=21;
+      this.rollno=22063;
+      }
+     }
+
+class StudentExecutor{
+ public static void main(String[] a){
+
+System.out.println("The name is "+name);
+System.out.println("The age is "+ age);
+System.out.println("the rollno is " + rollno);
+}
+}
+
+
+6.What is constructor in Java who provides the Default Constructor
+   constructor is a special type of method ,which has the same name as the class name , which does not have the return type , new keyword by using the help of the constructor it will create the object
+  Default constructor is created by the java itself when we create the class by default it will create the constructor by using thehelp of the javap command we can list the constructor and also the variabvle which are listed inside the class.
+Ex:
+class Employee{
+
+}
+it will by default create the constructor
+Employee(){
+}
+
+7.Can a constructor have the return type ? Why?
+  Constructor does not have the return type 
+
+
+
+
+
+
+8. Gives the Realword Example of a Has-a Relation ?
+   
+Has-a relation in Java it will provides the link from one class to another by calling it in the main class 
+Example - A college contains many of the department each department has faculties each faculty has teaches the different subject
+if we fetches the faculty details in the java it will gives the details of the faculty,taking subjects, belongs to which department and college details.
+like this we are calling one class in another class ,it will be linked to each other,all the details it contains.
+
+
+
+
+3.write a java program to perform CRUD operation on an Array
+  create an Array
+  Read an array
+  Update an element
+  Delete  an element
+class Amazon {
+
+    String laptopBrands[] = new String[8];
+    int index;
+
+    public boolean addLaptopBrand(String brand) {
+
+        boolean isAdded = false;
+if (index < laptopBrands.length) {
+ if (brand != null && !brand.isEmpty()) {
+laptopBrands[index++] = brand;
+                isAdded = true;
+            } else {
+      System.out.println("Array is full");
+            }
+        } else {
+     System.out.println("Invalid brand");
+        }
+        return isAdded;
+    }   
+
+    void getLaptopBrands() {
+
+        for(String laptopBrand:laptopBrands) {  
+            System.out.println("Laptop Brand: " + laptopBrand);
+        }
+    }
+}
+class AmazonExecutorExecutor {
+
+    public static void main(String[] args) {
+
+        Amazon a = new Amazon();
+
+        a.addLaptopBrand("Dell");
+        a.addLaptopBrand("HP");
+        a.addLaptopBrand("Lenovo");
+        a.addLaptopBrand("Asus");
+        a.addLaptopBrand("Acer");
+        a.addLaptopBrand("Apple");
+        a.addLaptopBrand("MSI");
+        a.addLaptopBrand("Samsung");
+
+        a.getLaptopBrands();
+    }
+} 
+        
+     
+
+
+
+   
+
+
